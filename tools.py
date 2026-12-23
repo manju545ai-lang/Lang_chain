@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 from pydantic import BaseModel, Field
 from langchain_core.tools import tool
-from src.modules import get_menu,get_servings
+from modules import get_menu,get_servings
 
 # Ensure akshay_demo/ root is on sys.path so `src` imports cleanly
 ROOT_DIR = Path(__file__).resolve().parent.parent
